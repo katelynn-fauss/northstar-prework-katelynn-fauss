@@ -1,27 +1,35 @@
-# Regional Sales Summary
+# Reginal Sales Analysis
 
-A small Python script, text script with summary from python, and excell work book that summarizes fictional regional sales data.
-Built as part of Coding Temple's AI Data Analytics
-Foundations course.
+A Python script that analyzes weekly regional sales data using built-in functions and a for loop to flag performance against the average.
 
-## What it does
+---
 
-The script defines a dictionary of fictional sales values for five
-regions, then prints the total and average across all regions.
+## What's in the repo
 
-## How to run
+- `hello_northstar.py` — main script; loads the sales dictionary, calculates sum, count, min, max, and average, then loops through each region to assign an `is_above_average` boolean
+- `hello_northstar_text.txt` — terminal output captured from running the script
+- `.gitignore`
+- `hello_northstar_analysis.xlsx` - excel workbook sheet
+- `README.md` — this file
 
-You need Python 3.10 or higher. From the terminal, in this folder:
+---
 
-    python hello_northstar.py
+## What I found
 
-(On Mac and Linux you may need `python3` instead of `python`.)
+Total weekly sales across all five regions came to $63,200, with an average of $12,640 per region. The spread between the lowest and highest regions was significant — the top performer (East) brought in nearly double the bottom performer (South). Most regions fell below the average, meaning a small number of strong regions pulled the average up.
 
-## Files
+---
 
-northstar-prework-yourname/
-├── README.md
-├── hello_northstar.py
-├── region_summary_report.txt
-├── hello_northstar_analysis.xlsx
-└── .gitignore
+## Above vs. below average
+
+| Region  | Sales   | Above average? |
+|---------|---------|----------------|
+| North   | $14,200 | True           |
+| South   | $9,100  | False          |
+| East    | $16,700 | True           |
+| West    | $10,800 | False          |
+| Central | $12,400 | False          |
+
+**Above average:** North, East
+
+**Below average:** South, West, Central
