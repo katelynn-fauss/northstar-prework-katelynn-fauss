@@ -1,6 +1,6 @@
 # Regional Sales Summary
 
-A small Python script that summarizes fictional regional sales data.
+A small Python script, text script with summary from python, and excell work book that summarizes fictional regional sales data.
 Built as part of Coding Temple's AI Data Analytics
 Foundations course.
 
